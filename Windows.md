@@ -1,3 +1,7 @@
+WARNING
+=======
+**These instructions are extremely outdated and probably don't apply anymore.**
+
 Building NLarn on Windows
 =========================
 
