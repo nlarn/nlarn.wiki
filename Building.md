@@ -42,22 +42,6 @@ On the terminal:
 
     brew install sdl lua glib pkg-config
 
-On OS X, the interface uses the SDL variant of [PDCurses](http://pdcurses.sourceforge.net/). [Download the source package](http://sourceforge.net/projects/pdcurses/files/pdcurses/3.4/PDCurses-3.4.tar.gz/download) and extract it into a temporary folder of your choice. After building it, copy the static library to _/usr/local/lib_ and the header files to _/usr/local/include_. To avoid a name clash with the NCurses headers that are installed per default, these have to be prefixed with _pd_.
-
-On the terminal:
-
-    cd ~/Downloads
-    curl -L -O http://downloads.sourceforge.net/pdcurses/3.4/PDCurses-3.4.tar.gz
-    test -d ~/tmp || mkdir ~/tmp
-    tar xzf PDCurses-3.4.tar.gz -C ~/tmp
-    cd ~/tmp/PDCurses-3.4/sdl1
-    make
-    cp libpdcurses.a /usr/local/lib
-    sed -i.bak -Ee 's/(curses\.h)/pd\1/' ../panel.h
-    cp ../panel.h  /usr/local/include/pdpanel.h
-    cp ../curses.h  /usr/local/include/pdcurses.h
-
-
 Now you have got all the tools - goto _Building_ below.
 
 Building
