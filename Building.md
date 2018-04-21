@@ -19,7 +19,7 @@ This list is mainly meant as an overview. The operating system specific build in
 Operating System specific build instructions
 --------------------------------------------
 
-* [Windows]
+* [[Windows]]
 
 Linux / FreeBSD
 ---------------
