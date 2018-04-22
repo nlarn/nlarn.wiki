@@ -33,14 +33,12 @@ Install the development packages for
  
 And continue with _Building_.
 
-MAC OS X
---------
+macOS
+-----
 
-Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). It depends on the Command Line Tools for Xcode or Xcode with X11. Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages _sdl_, _glib_, _lua_ and _pkg-config_.
+Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages _sdl_, _sdl_ttf_, _glib_, _lua_ and _pkg-config_:
 
-On the terminal: 
-
-    brew install sdl lua glib pkg-config
+    brew install sdl sdl_ttf lua glib pkg-config
 
 Now you have got all the tools - goto _Building_ below.
 
