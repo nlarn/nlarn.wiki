@@ -1,60 +1,40 @@
-WARNING
-=======
-**These instructions are extremely outdated and probably don't apply anymore.**
-
 Building NLarn on Windows
 =========================
 
-On Windows NLarn builds using [MinGW](http://www.mingw.org/). 
+On Windows NLarn builds using [MinGW](http://www.mingw.org/) hosted in [MSYS2](http://www.msys2.org/). 
 
 The [Nullsoft Scriptable Install System](http://sourceforge.net/projects/nsis/) is used to generate installation packages.
 
-Installing the MinGW base system
---------------------------------
+Installing MSYS2
+----------------
 
-Download and run the latest version of [mingw-get-inst](https://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/).
+Download and install [MSYS2](http://www.msys2.org/) and follow the installation instructions.
 
-During the step "Select components" add "MSYS Basic System" and "MinGW Developer ToolKit"
+For convenience reasons, you might want to use your Windows home directory as home directory for MSYS2, too. To achieve that, edit C:\MSYS2\etc\nsswitch.conf and replace the line 
 
-Adding required MinGW packages
-------------------------------
+    db_home: cygwin desc
 
-Once the installation of the minGW base system has completed, run the MinGW shell. You will find it in the programs menu below MinGW.
+with 
 
-Welcome to a sane working environment on Windows! Install the required additional packages using mingw-get:
+    db_home: windows 
 
-    mingw-get install mingw32-pdcurses mingw32-libpdcurses mingw32-libz msys-unzip msys-zip msys-wget
+Adding MSYS2/MinGW packages
+---------------------------
 
-Installing additional packages
-------------------------------
+When you have a working MSYS2 installation, run the **MSYS2 MSYS2** shell.
 
-Add [glib and glib-dev](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/) and [pkg-config](http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/) to your MinGW installation by extracting the appropriate packages to your MinGW root directory: when using the MinGW shell, paste the following lines into the terminal window:
+Install the required additional packages using pacman:
 
+    pacman -S msys/git msys/make msys/zip \
+        mingw32/mingw-w64-i686-gcc mingw32/mingw-w64-i686-glib2 \
+        mingw32/mingw-w64-i686-lua mingw32/mingw-w64-i686-ncurses \
+        mingw32/mingw-w64-i686-nsis mingw32/mingw-w64-i686-pkg-config \
+        mingw32/mingw-w64-i686-SDL mingw32/mingw-w64-i686-SDL_ttf \
+        mingw32/mingw-w64-i686-zlib
 
-    wget http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.1-1_win32.zip
-    wget http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib-dev_2.28.1-1_win32.zip
-    wget http://ftp.acc.umu.se/pub/gnome/binaries/win32/dependencies/pkg-config_0.25-1_win32.zip
-    wget http://ftp.acc.umu.se/pub/gnome/binaries/win32/dependencies/gettext-runtime-0.17-1.zip
-    unzip -d /mingw glib_2.28.1-1_win32.zip
-    unzip -d /mingw glib-dev_2.28.1-1_win32.zip
-    unzip -d /mingw pkg-config_0.25-1_win32.zip
-    unzip -d /mingw gettext-runtime-0.17-1.zip
+Building
+--------
 
+Building is performed from the **MSYS2 MinGW 32-bit** shell.
 
-Now download [the latest Lua 5.1 source package](http://www.lua.org/ftp/) and unpack it. Build it by calling _make mingw_ and install it by copying the following files into these subdirectories below the MinGW folders:
-
-File                                       | Location
--------------------------------------------|----------
-_lua.exe_ _luac.exe_                       | bin
-_lua.h_ _luaconf.h_ _lualib.h_ _lauxlib.h_ | include
-_liblua.a_                                 | lib
-
-To do so, paste the following lines into the MinGW terminal window:
-
-    wget http://www.lua.org/ftp/lua-5.1.4.tar.gz
-    tar xvzf lua-5.1.4.tar.gz
-    cd lua-5.1.4
-    make mingw
-    cp src/lua.exe src/luac.exe src/lua51.dll /mingw/bin
-    cp src/lua.h src/luaconf.h src/lauxlib.h src/lualib.h /mingw/include
-    cp src/liblua.a /mingw/lib
+    make SDLPDCURSES=Y
