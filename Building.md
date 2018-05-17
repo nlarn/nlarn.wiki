@@ -1,7 +1,7 @@
 Building nlarn
 ==============
 
-NLarn is known to build on Linux, *BSD, Mac OS X, and Windows. 
+NLarn is known to build on Linux, *BSD, macOS, and Windows. 
 
 Dependencies
 ------------
@@ -46,3 +46,7 @@ Building
 --------
 
 Build the game with _make_ (or _gmake_ on the BSDs).
+
+    make help
+
+explains the available options.
