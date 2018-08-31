@@ -29,7 +29,7 @@ Install the required additional packages using pacman:
         mingw32/mingw-w64-i686-gcc mingw32/mingw-w64-i686-glib2 \
         mingw32/mingw-w64-i686-lua mingw32/mingw-w64-i686-ncurses \
         mingw32/mingw-w64-i686-nsis mingw32/mingw-w64-i686-pkg-config \
-        mingw32/mingw-w64-i686-SDL mingw32/mingw-w64-i686-SDL_ttf \
+        mingw32/mingw-w64-i686-SDL2 mingw32/mingw-w64-i686-SDL2_ttf \
         mingw32/mingw-w64-i686-zlib
 
 Building
