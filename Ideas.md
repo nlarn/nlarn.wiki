@@ -48,8 +48,6 @@
 
 * <s>remove _genocide_</s> done
 * <s>add _cure poison_</s> done
-* Remove _dexterity_ and _strength_.
-    * Why? The strength spell is really useful. Dexterity less so, but that's because Dex hardly matters at the moment. (jpeg)
 * Turn the _cone of cold_ into the blast type spell for the damage type cold and add a blast type spell for the damage type acid.
 * <s>Add something like capital M to recast the last used spell so that it just skips to targeting mode.</s> done
 
