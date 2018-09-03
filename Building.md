@@ -36,7 +36,7 @@ And continue with _Building_.
 macOS
 -----
 
-Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages _sdl_, _sdl_ttf_, _glib_, _lua_ and _pkg-config_:
+Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages:
 
     brew install glib lua ncurses pkg-config sdl2 sdl2_ttf
 
