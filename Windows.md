@@ -26,11 +26,11 @@ When you have a working MSYS2 installation, run the **MSYS2 MSYS2** shell.
 Install the required additional packages using pacman:
 
     pacman -S msys/git msys/make msys/zip \
-        mingw32/mingw-w64-i686-gcc mingw32/mingw-w64-i686-glib2 \
-        mingw32/mingw-w64-i686-lua mingw32/mingw-w64-i686-ncurses \
-        mingw32/mingw-w64-i686-nsis mingw32/mingw-w64-i686-pkg-config \
-        mingw32/mingw-w64-i686-SDL2 mingw32/mingw-w64-i686-SDL2_ttf \
-        mingw32/mingw-w64-i686-zlib
+        mingw32/mingw-w64-i686-discount mingw32/mingw-w64-i686-gcc \
+        mingw32/mingw-w64-i686-glib2 mingw32/mingw-w64-i686-lua \
+        mingw32/mingw-w64-i686-ncurses mingw32/mingw-w64-i686-nsis \
+        mingw32/mingw-w64-i686-pkg-config mingw32/mingw-w64-i686-SDL2 \
+        mingw32/mingw-w64-i686-SDL2_ttf mingw32/mingw-w64-i686-zlib
 
 Building
 --------
