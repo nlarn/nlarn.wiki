@@ -22,8 +22,8 @@ Operating System specific build instructions
 
 * [[Windows]]
 
-Linux / FreeBSD
----------------
+Linux
+-----
 
 Install the development packages for
 
@@ -32,6 +32,15 @@ Install the development packages for
 * _lua_ (on Debian and derived distributions, e.g. Ubuntu and Mint it is called lua5.3)
 * _zlib_
  
+And continue with _Building_.
+
+FreeBSD
+-------
+
+Install required packages (this list applies to a default FreeBSD 11.2 installation):
+
+    pkg install discount glib gmake lua53 pkgconf
+
 And continue with _Building_.
 
 macOS
