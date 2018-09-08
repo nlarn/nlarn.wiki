@@ -32,6 +32,10 @@ Install the development packages for
 * _lua_ (on Debian and derived distributions, e.g. Ubuntu and Mint it is called lua5.3)
 * _zlib_
  
+Debian 9:
+
+    apt-get install discount gcc git libncurses5-dev liblua5.3-dev libglib2.0-dev make zlib1g-dev  
+
 And continue with _Building_.
 
 FreeBSD
