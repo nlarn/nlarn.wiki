@@ -20,10 +20,9 @@ This list is mainly meant as an overview. The operating system specific build in
 Operating System specific build instructions
 --------------------------------------------
 
-* [[Windows]]
+###  [[Windows]]
 
-Linux
------
+### Linux
 
 Install the development packages for
 
@@ -32,29 +31,25 @@ Install the development packages for
 * _lua_ (on Debian and derived distributions, e.g. Ubuntu and Mint it is called lua5.3)
 * _zlib_
  
-Debian 9:
+#### Debian 9:
 
     apt-get install discount gcc git libncurses5-dev liblua5.3-dev libglib2.0-dev make zlib1g-dev  
 
-And continue with _Building_.
-
-FreeBSD
--------
+### FreeBSD
 
 Install required packages (this list applies to a default FreeBSD 11.2 installation):
 
-    pkg install discount glib gmake lua53 pkgconf
+    pkg install discount glib git gmake lua53 pkgconf
 
-And continue with _Building_.
-
-macOS
------
+### macOS
 
 Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages:
 
     brew install discount glib lua ncurses pkg-config sdl2 sdl2_ttf
 
-Now you have got all the tools - goto _Building_ below.
+### OpenBSD
+
+    pkg_add discount glib2 git gmake lua-5.3.4
 
 Building
 --------
