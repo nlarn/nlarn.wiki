@@ -4,7 +4,7 @@
 
 * <s>Add a malus to player's attack if burdened.</s> done
 * A _flood_ should only harm tiny and small creatures. Others should be slowed down.
-* Add a bonus to hitting large monster, malus for small ones.
+* ~Add a bonus to hitting large monster, malus for small ones.~ done
 
 ## Monsters ##
 
