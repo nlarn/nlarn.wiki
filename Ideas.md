@@ -41,7 +41,7 @@
     * and/or teleportitis as a malus.
 
 ## Rings ##
-* Add a _ring of sustainment_ (protect against strength / dexterity drain).
+* ~Add a _ring of sustainment_ (protect against strength / dexterity drain).~ done as amulet
 * Add a _ring of searching_ that gives a chance to find nearby traps.
 
 ## Spells ##
