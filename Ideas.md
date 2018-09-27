@@ -63,7 +63,7 @@
 
 * <s>Add a temple where player can be healed and curses on items and player (blindness, ...) can be removed.</s> done
     * Altar donations can cure poison, blindness etc.
-* Split the _dnd store_ into multiple shops: a magic equipment store and a [blacksmith](http://ularn.svn.sourceforge.net/viewvc/ularn/ularn/trunk/TODO)
+* Split the _dnd store_ into multiple shops: a magic equipment store and a [blacksmith](https://sourceforge.net/p/ularn/code/HEAD/tree/ularn/trunk/TODO)
 
 ## Caverns ##
 
