@@ -13,7 +13,6 @@ This list is mainly meant as an overview. The operating system specific build in
 * A curses library that includes the panels library ([Ncurses](http://www.invisible-island.net/ncurses/) and [PDCurses](http://pdcurses.sourceforge.net/)  are known to work)
 * [discount](http://www.pell.portland.or.us/~orc/Code/discount/)
 * [GLib](http://library.gnome.org/devel/glib/stable/)
-* [Lua](http://www.lua.org/)
 * [pkg-config](http://pkgconfig.freedesktop.org)
 * [zlib](http://zlib.net/)
 
@@ -33,23 +32,23 @@ Install the development packages for
  
 #### Debian 9:
 
-    apt-get install discount gcc git libncurses5-dev liblua5.3-dev libglib2.0-dev make zlib1g-dev  
+    apt-get install discount gcc git libncurses5-dev libglib2.0-dev make zlib1g-dev  
 
 ### FreeBSD
 
 Install required packages (this list applies to a default FreeBSD 11.2 installation):
 
-    pkg install discount glib git gmake lua53 pkgconf
+    pkg install discount glib git gmake pkgconf
 
 ### macOS
 
 Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages:
 
-    brew install discount glib lua ncurses pkg-config sdl2 sdl2_ttf
+    brew install discount glib ncurses pkg-config sdl2 sdl2_ttf
 
 ### OpenBSD
 
-    pkg_add discount glib2 git gmake lua-5.3.4
+    pkg_add discount glib2 git gmake
 
 Building
 --------
