@@ -27,7 +27,6 @@ Install the development packages for
 
 * _glib2_ 
 * _ncurses_
-* _lua_ (on Debian and derived distributions, e.g. Ubuntu and Mint it is called lua5.3)
 * _zlib_
  
 #### Debian 9:
