@@ -43,7 +43,7 @@ Install required packages (this list applies to a default FreeBSD 11.2 installat
 
 Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages:
 
-    brew install discount glib ncurses pkg-config sdl2 sdl2_ttf
+    brew install discount dylibbundler glib ncurses pkg-config sdl2 sdl2_ttf
 
 ### OpenBSD
 
