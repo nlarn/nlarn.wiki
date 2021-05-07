@@ -32,7 +32,7 @@
 * <s>Add a _potion of power_ (restore MP).</s> done
 * <s>Add a _potion of recovery_ (restore attributes).</s> done
 * <s>The _potion of instant healing_ should cure blindness, confusion and sickness.</s> done for blessed potions
-* The _potion of see invisible_ should cure blindness.
+* <s>The _potion of see invisible_ should cure blindness.</s> done
 * Idea by Michael Ax: If one could drink the _potion of cure dianthroritis_, then alter-reality on V3 would recreate it or time-warp, if used in time, would restore it. There's nothing to do after you have the potion and allowing one to play games with it, especially ones that might enable a higher score, could open up the end-game. It's already fun to reroll V3, but allowing the potion to come into play might just add to it. Drinking it could convey (time-limited) boni:
     * to-hit bonus
     * knowledge of all spells
