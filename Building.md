@@ -22,16 +22,13 @@ Operating System specific build instructions
 ###  [[Windows]]
 
 ### Linux
+#### RedHat Family OS (e.g. Fedora):
 
-Install the development packages for
+    sudo dnf install discount make gcc git ncurses-devel glib2-devel zlib-ng-devel
 
-* _glib2_ 
-* _ncurses_
-* _zlib_
- 
-#### Debian 9:
+#### Debian Family OS (e.g. Ubuntu):
 
-    apt-get install discount gcc git libncurses5-dev libglib2.0-dev make zlib1g-dev  
+    sudo apt install discount gcc git libncurses-dev libglib2.0-dev make zlib1g-dev 
 
 ### FreeBSD
 
