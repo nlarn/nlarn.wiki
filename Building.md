@@ -25,10 +25,14 @@ Operating System specific build instructions
 #### RedHat Family OS (e.g. Fedora):
 
     sudo dnf install discount make gcc git ncurses-devel glib2-devel zlib-ng-devel
+    # When building with SDLPDCURSES=Y
+    sudo dnf install SDL2-devel SDL2_ttf-devel
 
 #### Debian Family OS (e.g. Ubuntu):
 
-    sudo apt install discount gcc git libncurses-dev libglib2.0-dev make zlib1g-dev 
+    sudo apt install discount gcc git libncurses-dev libglib2.0-dev make zlib1g-dev
+    # When building with SDLPDCURSES=Y
+    sudo apt install libsdl2-dev libsdl2-ttf-dev
 
 ### FreeBSD
 
