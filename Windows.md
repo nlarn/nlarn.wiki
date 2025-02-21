@@ -21,20 +21,24 @@ with
 Adding MSYS2/MinGW packages
 ---------------------------
 
-When you have a working MSYS2 installation, run the **MSYS2 MSYS2** shell.
+When you have a working MSYS2 installation, run the **MSYS2 UCRT64** shell.
 
 Install the required additional packages using pacman:
 
     pacman -S msys/git msys/make msys/zip \
-        mingw32/mingw-w64-i686-discount mingw32/mingw-w64-i686-gcc \
-        mingw32/mingw-w64-i686-glib2 \
-        mingw32/mingw-w64-i686-ncurses mingw32/mingw-w64-i686-nsis \
-        mingw32/mingw-w64-i686-pkg-config mingw32/mingw-w64-i686-SDL2 \
-        mingw32/mingw-w64-i686-SDL2_ttf mingw32/mingw-w64-i686-zlib
+        ucrt64/mingw-w64-ucrt-x86_64-discount \
+        ucrt64/mingw-w64-ucrt-x86_64-gcc \
+        ucrt64/mingw-w64-ucrt-x86_64-glib2 \
+        ucrt64/mingw-w64-ucrt-x86_64-ncurses \ 
+        ucrt64/mingw-w64-ucrt-x86_64-nsis \
+        ucrt64/mingw-w64-ucrt-x86_64-pkg-config \
+        ucrt64/mingw-w64-ucrt-x86_64-SDL2 \
+        ucrt64/mingw-w64-ucrt-x86_64-SDL2_ttf \
+        ucrt64/mingw-w64-ucrt-x86_64-zlib
 
 Building
 --------
 
-Building is performed from the **MSYS2 MinGW 32-bit** shell.
+Building is performed from the **MSYS2 UCRT64** shell.
 
     make SDLPDCURSES=Y
