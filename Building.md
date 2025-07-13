@@ -24,13 +24,13 @@ Operating System specific build instructions
 ### Linux
 #### RedHat Family OS (e.g. Fedora):
 
-    sudo dnf install discount make gcc git ncurses-devel glib2-devel zlib-ng-devel
+    sudo dnf install pandoc make gcc git ncurses-devel glib2-devel zlib-ng-devel
     # When building with SDLPDCURSES=Y
     sudo dnf install SDL2-devel SDL2_ttf-devel
 
 #### Debian Family OS (e.g. Ubuntu):
 
-    sudo apt install discount gcc git libncurses-dev libglib2.0-dev make zlib1g-dev
+    sudo apt install pandoc gcc git libncurses-dev libglib2.0-dev make zlib1g-dev
     # When building with SDLPDCURSES=Y
     sudo apt install libsdl2-dev libsdl2-ttf-dev
 
@@ -38,17 +38,17 @@ Operating System specific build instructions
 
 Install required packages (this list applies to a default FreeBSD 11.2 installation):
 
-    pkg install discount glib git gmake pkgconf
+    pkg install hs-pandoc glib git gmake pkgconf
 
 ### macOS
 
 Install [Homebrew](https://github.com/mxcl/homebrew/wiki/installation). Installation instructions can be found on the Homebrew page. When homebrew is installed, you can install the required packages:
 
-    brew install discount dylibbundler glib ncurses pkg-config sdl2 sdl2_ttf
+    brew install pandoc dylibbundler glib ncurses pkg-config sdl2 sdl2_ttf
 
 ### OpenBSD
 
-    pkg_add discount glib2 git gmake
+    pkg_add pandoc glib2 git gmake
 
 Building
 --------
