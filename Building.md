@@ -11,8 +11,8 @@ This list is mainly meant as an overview. The operating system specific build in
 * A decent C compiler. Development mainly happens with GCC, clang is also known to work.
 * [GNU make](http://www.gnu.org/software/make/)
 * A curses library that includes the panels library ([Ncurses](http://www.invisible-island.net/ncurses/) and [PDCurses](https://pdcurses.org/)  are known to work)
-* [discount](http://www.pell.portland.or.us/~orc/Code/discount/)
 * [GLib](http://library.gnome.org/devel/glib/stable/)
+* [Pandoc](https://pandoc.org/)
 * [pkg-config](http://pkgconfig.freedesktop.org)
 * [zlib](http://zlib.net/)
 
