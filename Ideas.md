@@ -48,7 +48,7 @@
 
 * ~remove _genocide_~ done
 * ~add _cure poison_~ done
-* Turn the _cone of cold_ into the blast type spell for the damage type cold and add a blast type spell for the damage type acid.
+* ~Turn the _cone of cold_ into the blast type spell for the damage type cold~ and add a blast type spell for the damage type acid.
 * ~Add something like capital M to recast the last used spell so that it just skips to targeting mode.~ done
 
 ## Scrolls ##
